@@ -1,9 +1,23 @@
 {
   "id": "tenko.viewer.pdf",
   "name": "PDF navigation",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "description": "Choose how PDFs open and move through long documents. Long document keeps Tenko's order of tools, page display and page navigation. Reading puts the display tools above the pages and page navigation with Edit PDF below, or the reverse when the reading bar is set below the document. A personal copy can arrange the tools, page display, page navigation and Edit PDF above and below the pages. Tenko renders every page and runs every command.",
   "runtime": "wasm",
+  "activation": {
+    "fileExtensions": [
+      ".pdf"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "document"
+    ],
+    "optional": [
+      "history"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},

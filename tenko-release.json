@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.viewer.pdf",
-  "tag": "v0.9.2",
+  "tag": "v0.9.3",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2226,
-      "sha256": "cb08881f5963e5ebfb8f065bd7ece52dd3e601cea4284bfad5bd8dabc67e3e76"
+      "sha256": "2370d225db99e03760e5caba7ff3c487684104a34674229d1affa6f05a1869be"
     },
     {
       "path": "manifest.json",
-      "bytes": 2789,
-      "sha256": "c9a8e4830d5cec3371e90ea0e2af09adc7a15be43fb4a877430ec96f971c398e"
+      "bytes": 2976,
+      "sha256": "f31abbf8849b72f6483da504a511352e5b505478c6fcdd95c68767cf27e46336"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -66,14 +66,14 @@
   ],
   "assets": [
     {
-      "path": "c20e3f693709d498d95b5dcc7d5c5d819d42b75bdc3ff7eacc480d39aa1be626.json",
-      "bytes": 37649,
-      "sha256": "c20e3f693709d498d95b5dcc7d5c5d819d42b75bdc3ff7eacc480d39aa1be626"
+      "path": "0819d92c768d9b392ddfe7196554dcd7049d85adb94e2465eeecda1717f1df1f.json",
+      "bytes": 37868,
+      "sha256": "0819d92c768d9b392ddfe7196554dcd7049d85adb94e2465eeecda1717f1df1f"
     },
     {
-      "path": "tenko.viewer.pdf-0.9.2.tar.gz",
-      "bytes": 84172,
-      "sha256": "2f01decdc99068a4183ce0b1a016a66831316895e6d5dd964ada749e42c1e0df"
+      "path": "tenko.viewer.pdf-0.9.3.tar.gz",
+      "bytes": 84249,
+      "sha256": "cb3a43d3f96cd57ce9752eb946d8afbaac3eb2907a7f3ba5c93de92058c9d775"
     }
   ]
 }
